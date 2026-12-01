@@ -15,6 +15,249 @@
   "layout": [
     {
       "blockType": "gallery",
+      "heading": "School Pictures 2026",
+      "layout": "grid",
+      "images": [
+        {
+          "image": {
+            "alt": "The whole school on picture day: nine students in dress clothes and two teachers standing together under autumn trees",
+            "url": "/media/gallery-image-20261129-1.webp",
+            "filename": "gallery-image-20261129-1.webp",
+            "mimeType": "image/webp",
+            "width": 1610,
+            "height": 1070,
+            "sizes": {
+              "thumb": {
+                "url": "/media/gallery-image-20261129-1-400x266.webp",
+                "width": 400,
+                "height": 266,
+                "mimeType": "image/webp",
+                "filesize": 26602,
+                "filename": "gallery-image-20261129-1-400x266.webp"
+              },
+              "card": {
+                "url": "/media/gallery-image-20261129-1-800x532.webp",
+                "width": 800,
+                "height": 532,
+                "mimeType": "image/webp",
+                "filesize": 72010,
+                "filename": "gallery-image-20261129-1-800x532.webp"
+              },
+              "full": {
+                "url": "/media/gallery-image-20261129-1.webp",
+                "width": 1610,
+                "height": 1070,
+                "mimeType": "image/webp",
+                "filename": "gallery-image-20261129-1.webp"
+              }
+            },
+            "id": "17d3b106a6f09a1db8dc7400"
+          },
+          "videoUrl": null,
+          "caption": null,
+          "id": "097b9cf6c1814b5339af3992"
+        },
+        {
+          "image": {
+            "alt": "Five students in dress clothes standing in a row and smiling under autumn trees",
+            "url": "/media/gallery-image-20261129-2.webp",
+            "filename": "gallery-image-20261129-2.webp",
+            "mimeType": "image/webp",
+            "width": 2400,
+            "height": 1601,
+            "sizes": {
+              "thumb": {
+                "url": "/media/gallery-image-20261129-2-400x267.webp",
+                "width": 400,
+                "height": 267,
+                "mimeType": "image/webp",
+                "filesize": 19540,
+                "filename": "gallery-image-20261129-2-400x267.webp"
+              },
+              "card": {
+                "url": "/media/gallery-image-20261129-2-800x534.webp",
+                "width": 800,
+                "height": 534,
+                "mimeType": "image/webp",
+                "filesize": 51548,
+                "filename": "gallery-image-20261129-2-800x534.webp"
+              },
+              "full": {
+                "url": "/media/gallery-image-20261129-2.webp",
+                "width": 2400,
+                "height": 1601,
+                "mimeType": "image/webp",
+                "filename": "gallery-image-20261129-2.webp"
+              }
+            },
+            "id": "84e2332dc5f6e8d1fccaf2c0"
+          },
+          "videoUrl": null,
+          "caption": null,
+          "id": "b08c0541a3779a7e2191f2ef"
+        },
+        {
+          "image": {
+            "alt": "Three young students in dress clothes holding hands and smiling outdoors",
+            "url": "/media/gallery-image-20261129-3.webp",
+            "filename": "gallery-image-20261129-3.webp",
+            "mimeType": "image/webp",
+            "width": 2400,
+            "height": 1601,
+            "sizes": {
+              "thumb": {
+                "url": "/media/gallery-image-20261129-3-400x267.webp",
+                "width": 400,
+                "height": 267,
+                "mimeType": "image/webp",
+                "filesize": 16272,
+                "filename": "gallery-image-20261129-3-400x267.webp"
+              },
+              "card": {
+                "url": "/media/gallery-image-20261129-3-800x534.webp",
+                "width": 800,
+                "height": 534,
+                "mimeType": "image/webp",
+                "filesize": 43064,
+                "filename": "gallery-image-20261129-3-800x534.webp"
+              },
+              "full": {
+                "url": "/media/gallery-image-20261129-3.webp",
+                "width": 2400,
+                "height": 1601,
+                "mimeType": "image/webp",
+                "filename": "gallery-image-20261129-3.webp"
+              }
+            },
+            "id": "c1015f39c9ecac0a77fad2ac"
+          },
+          "videoUrl": null,
+          "caption": null,
+          "id": "dc1fc60644cb7bd870d237b2"
+        },
+        {
+          "image": {
+            "alt": "Students holding a rainbow parachute high while one kneels underneath, laughing",
+            "url": "/media/gallery-image-20261129-4.webp",
+            "filename": "gallery-image-20261129-4.webp",
+            "mimeType": "image/webp",
+            "width": 2400,
+            "height": 1601,
+            "sizes": {
+              "thumb": {
+                "url": "/media/gallery-image-20261129-4-400x267.webp",
+                "width": 400,
+                "height": 267,
+                "mimeType": "image/webp",
+                "filesize": 29506,
+                "filename": "gallery-image-20261129-4-400x267.webp"
+              },
+              "card": {
+                "url": "/media/gallery-image-20261129-4-800x534.webp",
+                "width": 800,
+                "height": 534,
+                "mimeType": "image/webp",
+                "filesize": 78732,
+                "filename": "gallery-image-20261129-4-800x534.webp"
+              },
+              "full": {
+                "url": "/media/gallery-image-20261129-4.webp",
+                "width": 2400,
+                "height": 1601,
+                "mimeType": "image/webp",
+                "filename": "gallery-image-20261129-4.webp"
+              }
+            },
+            "id": "30304d9e528d3dc403ee4a28"
+          },
+          "videoUrl": null,
+          "caption": null,
+          "id": "11ce1fb2d0c637a7bc71ee36"
+        },
+        {
+          "image": {
+            "alt": "A student sitting on the grass and laughing under a billowing rainbow parachute",
+            "url": "/media/gallery-image-20261129-5.webp",
+            "filename": "gallery-image-20261129-5.webp",
+            "mimeType": "image/webp",
+            "width": 2400,
+            "height": 1601,
+            "sizes": {
+              "thumb": {
+                "url": "/media/gallery-image-20261129-5-400x267.webp",
+                "width": 400,
+                "height": 267,
+                "mimeType": "image/webp",
+                "filesize": 22166,
+                "filename": "gallery-image-20261129-5-400x267.webp"
+              },
+              "card": {
+                "url": "/media/gallery-image-20261129-5-800x534.webp",
+                "width": 800,
+                "height": 534,
+                "mimeType": "image/webp",
+                "filesize": 61198,
+                "filename": "gallery-image-20261129-5-800x534.webp"
+              },
+              "full": {
+                "url": "/media/gallery-image-20261129-5.webp",
+                "width": 2400,
+                "height": 1601,
+                "mimeType": "image/webp",
+                "filename": "gallery-image-20261129-5.webp"
+              }
+            },
+            "id": "c44759f0016510313cac4b9b"
+          },
+          "videoUrl": null,
+          "caption": null,
+          "id": "1f29a7ff5114840ac45c8195"
+        },
+        {
+          "image": {
+            "alt": "A student kneeling on the grass and reaching up to touch a rainbow parachute",
+            "url": "/media/gallery-image-20261129-6.webp",
+            "filename": "gallery-image-20261129-6.webp",
+            "mimeType": "image/webp",
+            "width": 2400,
+            "height": 1601,
+            "sizes": {
+              "thumb": {
+                "url": "/media/gallery-image-20261129-6-400x267.webp",
+                "width": 400,
+                "height": 267,
+                "mimeType": "image/webp",
+                "filesize": 22770,
+                "filename": "gallery-image-20261129-6-400x267.webp"
+              },
+              "card": {
+                "url": "/media/gallery-image-20261129-6-800x534.webp",
+                "width": 800,
+                "height": 534,
+                "mimeType": "image/webp",
+                "filesize": 60744,
+                "filename": "gallery-image-20261129-6-800x534.webp"
+              },
+              "full": {
+                "url": "/media/gallery-image-20261129-6.webp",
+                "width": 2400,
+                "height": 1601,
+                "mimeType": "image/webp",
+                "filename": "gallery-image-20261129-6.webp"
+              }
+            },
+            "id": "1e35a4510c4cd7fc6087cbb0"
+          },
+          "videoUrl": null,
+          "caption": null,
+          "id": "fb6735e0ec4eabd593232838"
+        }
+      ],
+      "id": "5f8ed1a57b8327497636fd09",
+      "blockName": null
+    },
+    {
+      "blockType": "gallery",
       "heading": "Life at Pathway",
       "layout": "grid",
       "images": [
