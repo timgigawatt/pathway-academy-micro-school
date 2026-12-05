@@ -1,0 +1,28 @@
+{
+  "platform": "facebook",
+  "post_id": "122207095358400124",
+  "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid031GQUuPeecffJQC3C5vzShqtmJUDr6DjPz7XKprjrfAyQ7oMHGopZEyEfxFF2hfQRl&id=61562003723548",
+  "date": "2026-11-21",
+  "text": "We had our annual Thanksgiving Pie Celebration. I love hearing all of the beautiful things my students are thankful for.",
+  "images": [
+    {
+      "id": "facebook-122207095358400124-1",
+      "url": "/media/social/facebook-122207095358400124-1.webp",
+      "alt": "Photo from the November 21 Facebook post: \"We had our annual Thanksgiving Pie Celebration. I love hearing all of the beautiful things my students are thankful for.\"",
+      "width": 590,
+      "height": 443,
+      "sizes": {
+        "thumb": {
+          "url": "/media/social/facebook-122207095358400124-1-400w.webp",
+          "width": 400,
+          "height": 300
+        },
+        "card": {
+          "url": "/media/social/facebook-122207095358400124-1.webp",
+          "width": 590,
+          "height": 443
+        }
+      }
+    }
+  ]
+}
